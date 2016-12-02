@@ -26,8 +26,8 @@ Welcome to the git_test wiki!
     * 용어2-1
 
 #문서링크
-[TEST1](https://gitub.com)
-[테스트 링크](http://www.naver.com)
-[미생성된 문서](https://github.com/micosara/git_test/wiki/위키생성
+[TEST1][https://gitub.com]
+[테스트 링크][http://www.naver.com]
+[미생성된 문서][https://github.com/micosara/git_test/wiki/위키생성]
 
 
